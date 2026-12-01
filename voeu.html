@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vœux de Décembre - David Adiha</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a472a, #2d5a27);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .carte-voeux {
+            background-color: #ffffff;
+            max-width: 600px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            border-top: 8px solid #c0392b;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+
+        .expediteur {
+            font-size: 0.9rem;
+            color: #555;
+            font-style: italic;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+        }
+
+        h1 {
+            color: #c0392b;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        .destinataires {
+            font-weight: bold;
+            color: #1a472a;
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        .message {
+            color: #333;
+            line-height: 1.6;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 20px;
+            padding-right: 20px;
+            color: #444;
+        }
+
+        .signature .nom {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #c0392b;
+            margin-top: 5px;
+        }
+
+        .audio-container {
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        .audio-container p {
+            font-size: 0.85rem;
+            color: #777;
+            margin-bottom: 8px;
+        }
+
+        audio {
+            width: 100%;
+        }
+
+        /* Section Livre d'Or */
+        .section-livre-dor {
+            background-color: #ffffff;
+            max-width: 600px;
+            width: 100%;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .section-livre-dor h2 {
+            color: #1a472a;
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .form-groupe {
+            margin-bottom: 15px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #1a472a;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #c0392b;
+        }
+
+        .liste-messages {
+            margin-top: 25px;
+            border-top: 2px solid #f0f0f0;
+            padding-top: 15px;
+        }
+
+        .message-item {
+            background-color: #f9f9f9;
+            padding: 12px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .message-item strong {
+            color: #c0392b;
+        }
+
+        .particule {
+            position: fixed;
+            top: -20px;
+            font-size: 24px;
+            user-select: none;
+            pointer-events: none;
+            animation: chute linear forwards;
+        }
+
+        @keyframes chute {
+            to {
+                transform: translateY(105vh) rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+        
+        <div class="carte-voeux">
+            <p class="expediteur">
+                De la part de <strong>David Adiha</strong>, étudiant en première année  à l'INSTI de Lokossa,
+            </p>
+
+            <h1>🎄 Bon début de mois de décembre ! 🎄</h1>
+
+            <p class="destinataires">
+                Chers parents, chers amis, chers professeurs et chers Docteurs de l'INSTI de Lokossa,
+            </p>
+
+            <p class="message">
+                Je vous souhaite à chacun un heureux et merveilleux début de mois de décembre. Que ce mois vous apporte la joie, la santé et la réussite.
+            </p>
+
+            <div class="signature">
+                <p>Avec toute mon affection,</p>
+                <p class="nom">David 😍</p>
+            </div>
+
+            <!-- Lecteur Audio -->
+            <div class="audio-container">
+                <p>🎵 Une petite mélodie pour accompagner tes vœux :</p>
+                <!-- Remplace 'dd' par le chemin de ton fichier audio -->
+                <audio controls src="decembre"
+                ">
+                    Ton navigateur ne supporte pas l'élément audio.
+                </audio>
+            </div>
+        </div>
+
+        <!-- Section pour laisser un mot -->
+        <div class="section-livre-dor">
+            <h2>Laisse un mot à David ✨</h2>
+            <form id="formulaire-message">
+                <div class="form-groupe">
+                    <input type="text" id="nom" placeholder="Ton nom" required>
+                </div>
+                <div class="form-groupe">
+                    <textarea id="message" rows="3" placeholder="Ton message pour David..." required></textarea>
+                </div>
+                <button type="submit">Envoyer mon message</button>
+            </form>
+
+            <div class="liste-messages" id="liste-messages">
+                <!-- Les messages envoyés apparaîtront ici -->
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        const formulaire = document.getElementById('formulaire-message');
+        const listeMessages = document.getElementById('liste-messages');
+        const symboles = ['🎄', '❄️', '✨', '🎉', '⭐'];
+
+        // Gestion du formulaire
+        formulaire.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const nom = document.getElementById('nom').value;
+            const message = document.getElementById('message').value;
+
+            // Créer l'élément de message
+            const divMessage = document.createElement('div');
+            divMessage.classList.add('message-item');
+            divMessage.innerHTML = <strong>${nom} :</strong> ${message};
+
+            // Ajouter en haut de la liste
+            listeMessages.prepend(divMessage);
+
+            // Effacer le formulaire
+            formulaire.reset();
+
+            // Déclencher une petite pluie festive
+            creerPluieFestive();
+        });
+
+        // Animation festive
+        function creerPluieFestive() {
+            for (let i = 0; i < 15; i++) {
+                setTimeout(() => {
+                    const particule = document.createElement('div');
+                    particule.classList.add('particule');
+                    particule.innerText = symboles[Math.floor(Math.random() * symboles.length)];
+                    particule.style.left = Math.random() * 100 + 'vw';
+                    particule.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                    document.body.appendChild(particule);
+
+                    setTimeout(() => particule.remove(), 5000);
+                }, i * 100);
+            }
+        }
+    </script>
+</body>
+</html>
